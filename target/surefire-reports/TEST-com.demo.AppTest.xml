@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.demo.AppTest" time="0.013" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="java.specification.version" value="1.8"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\sem 6\INT 332\jenkins\devops-lab\jenkins-maven-demo\target\test-classes;C:\sem 6\INT 332\jenkins\devops-lab\jenkins-maven-demo\target\classes;C:\Users\junai\.m2\repository\junit\junit\3.8.1\junit-3.8.1.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Java\jdk1.8.0_481\jre\bin"/>
+    <property name="sun.java.command" value="C:\Windows\Temp\surefire146967458389979913\surefirebooter-20260604170817180_3.jar C:\Windows\Temp\surefire146967458389979913 2026-06-04T17-08-16_774-jvmRun1 surefire-20260604170817180_1tmp surefire_0-20260604170817180_2tmp"/>
+    <property name="surefire.test.class.path" value="C:\sem 6\INT 332\jenkins\devops-lab\jenkins-maven-demo\target\test-classes;C:\sem 6\INT 332\jenkins\devops-lab\jenkins-maven-demo\target\classes;C:\Users\junai\.m2\repository\junit\junit\3.8.1\junit-3.8.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\junai"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.home" value="C:\Java\jdk1.8.0_481\jre"/>
+    <property name="basedir" value="C:\sem 6\INT 332\jenkins\devops-lab\jenkins-maven-demo"/>
+    <property name="file.separator" value="\"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="C:\Windows\Temp\surefire146967458389979913\surefirebooter-20260604170817180_3.jar"/>
+    <property name="sun.boot.class.path" value="C:\Java\jdk1.8.0_481\jre\lib\resources.jar;C:\Java\jdk1.8.0_481\jre\lib\rt.jar;C:\Java\jdk1.8.0_481\jre\lib\jsse.jar;C:\Java\jdk1.8.0_481\jre\lib\jce.jar;C:\Java\jdk1.8.0_481\jre\lib\charsets.jar;C:\Java\jdk1.8.0_481\jre\lib\jfr.jar;C:\Java\jdk1.8.0_481\jre\classes"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="1.8.0_481-b10"/>
+    <property name="user.name" value="junai"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.endorsed.dirs" value="C:\Java\jdk1.8.0_481\jre\lib\endorsed"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\junai\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.sun.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\WINDOWS\TEMP\"/>
+    <property name="java.version" value="1.8.0_481"/>
+    <property name="user.dir" value="C:\sem 6\INT 332\jenkins\devops-lab\jenkins-maven-demo"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="C:\Java\jdk1.8.0_481\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\apache-maven-3.9.11\bin;C:\Program Files\Java\jdk-25\bin;C:\MinGW\bin;C:\MinGW\bin;C:\hadoosetup\hadoop-3.2.4.tar\hadoop-3.2.4\bin;C:\Java\jdk1.8.0_481\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\derby\db-derby-10.14.2.0-bin\bin;C:\hive\apache-hive-3.1.2-bin\bin;C:\hive\apache-hive-3.1.2-bin\lib;C:\Program Files\cursor\resources\app\bin;C:\hbase\hbase-1.4.9-bin\hbase-1.4.9\bin;c:\Users\junai\AppData\Local\Programs\cursor\resources\app\codeBin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Git\cmd;C:\apache-maven-3.9.11\bin;C:\Program Files\Java\jdk-25\bin;C:\MinGW\bin;C:\MinGW\bin;C:\hadoosetup\hadoop-3.2.4.tar\hadoop-3.2.4\bin;C:\Java\jdk1.8.0_481\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\derby\db-derby-10.14.2.0-bin\bin;C:\hive\apache-hive-3.1.2-bin\bin;C:\hive\apache-hive-3.1.2-bin\lib;C:\Java\jdk1.8.0_481\bin;C:\Users\junai\scoop\shims;C:\Users\junai\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\junai\AppData\Local\Programs\Python\Python313\;C:\Users\junai\AppData\Local\Microsoft\WindowsApps;C:\Users\junai\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_M;C:\Users\junai\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\junai\AppData\Local\Programs\Antigravity\bin;C:\Users\junai\AppData\Local\Programs\Microsoft VS Code\bin;C:\cassandra\bin;C:\Python27;C:\Cassandra\CASSANDRA\CASSANDRA\cassandra\bin;C:\Python27;."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25.481-b10"/>
+    <property name="java.specification.maintenance.version" value="6"/>
+    <property name="java.ext.dirs" value="C:\Java\jdk1.8.0_481\jre\lib\ext;C:\WINDOWS\Sun\Java\lib\ext"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="52.0"/>
+  </properties>
+  <testcase name="testApp" classname="com.demo.AppTest" time="0.002"/>
+</testsuite>
